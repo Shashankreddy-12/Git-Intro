@@ -1,2 +1,4 @@
 # Git-Intro
-Getting started with Git
+Getting started with Git.
+
+# Welcome Git
